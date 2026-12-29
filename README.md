@@ -1,92 +1,79 @@
 # 👋 Hi, I'm Najan Ramesh Somanth
 
-\<!-- Animated introduction -->
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Turning+Data+into+Insights;Always+Learning+and+Growing)
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Turning+Data+into+Meaningful+Insights;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Turning+Data+into+Meaningful+Insights;Always+Learning+and+Growing)" alt="Typing SVG" /> \</p>
+**Aspiring Data Analyst | Final Year Computer Engineering Student**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-blue?style=for-the-badge](https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-orange?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Learning-Python-green?style=for-the-badge](https://img.shields.io/badge/Learning-Python-green?style=for-the-badge)" /> \</p>
+---
 
 ## 🚀 About Me
 
-I'm a Final Year Computer Engineering student and an aspiring Data Analyst passionate about transforming raw data into meaningful business insights.
+I'm a Final Year Computer Engineering student passionate about Data Analytics, Business Intelligence, and problem-solving.
 
-Currently, I am developing my skills in Data Analytics and learning how to solve real-world business problems using data.
+I enjoy exploring datasets, identifying patterns, and transforming raw data into meaningful insights that support better business decisions.
 
-- 🎓 Final Year Computer Engineering Student.
-- 📊 Learning Data Analytics.
-- 🐍 Practising Python programming.
-- 🗄️ Learning SQL and database management.
-- 📈 Working with Power BI and Excel.
-- 🔍 Interested in Data Analysis, Data Visualization and Business Intelligence.
-- 🎯 Goal: Become a skilled Data Analyst.
+- 🎓 Final Year Computer Engineering Student
+- 📊 Learning Data Analytics
+- 🐍 Practising Python programming
+- 🗄️ Learning SQL and database management
+- 📈 Exploring Power BI, Excel and Tableau
+- 🔍 Interested in Data Visualization and Business Analytics
+- 🎯 Aspiring to become a professional Data Analyst
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
-### Programming & Query Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Data Analytics & Visualization
+**Data Analytics & Visualization**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\</p>
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### Development Tools
+**Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ## 📂 Featured Projects
 
-| Project                          | Description                                         | Tools            |
-| -------------------------------- | --------------------------------------------------- | ---------------- |
-| Python Programming               | Python fundamentals and coding exercises            | Python           |
-| Hospital Emergency Room Analysis | Analysing patient visits and emergency room trends  | Data Analytics   |
-| Restaurant Sales Analysis        | Exploring restaurant sales and business performance | Excel / Power BI |
+| Project | Description | Tools |
+|---|---|---|
+| Python Programming | Python coding exercises and fundamentals | Python |
+| Hospital Emergency Room Analysis | Analysing patient visits and emergency room trends | Data Analytics |
+| Restaurant Sales Analysis | Analysing restaurant sales and business performance | Excel / Power BI |
 
 *More projects coming soon!*
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=RameShNajan&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=RameShNajan\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RameShNajan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=RameShNajan\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RameShNajan&show_icons=true&theme=tokyonight&hide_border=true)
 
-## 🐍 Contribution Animation
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RameShNajan&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/RameShNajan/RameShNajan/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/RameShNajan/RameShNajan/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
-\</p>
+## 🐍 Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/RameShNajan/RameShNajan/output/github-contribution-grid-snake-dark.svg)
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_PORTFOLIO_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge\&logo=googlechrome)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/RameShNajan](https://github.com/RameShNajan)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/RameShNajan)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge&logo=googlechrome)](YOUR_PORTFOLIO_URL)
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 "Turning Data into Insights, and Insights into Impact."\</b>
-\</p>
+### 💡 My Motto
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+**"Turning Data into Insights, and Insights into Impact."**
+
+⭐ Thanks for visiting my GitHub profile!

@@ -107,7 +107,7 @@ datasets into actionable insights.
 class DataAnalyst:
 
     def _init_(self):
-        self.name = "YOUR NAME"
+        self.name = "Najan Ramesh Somnath"
         self.role = "Data Analyst"
         self.location = "India"
 

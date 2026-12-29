@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name]
+# Hi, I'm Ramesh Najan
 
 I'm a data analyst interested in how sales, pricing and customer behaviour shape business decisions.
 

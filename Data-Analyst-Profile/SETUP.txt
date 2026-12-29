@@ -1,6 +1,0 @@
-1. Replace [Your Name] in README.md and adjust the introduction. Review the analysis before publishing. The example is synthetic. Keep that disclosure.
-2. Add real project and contact links using the commented section at the bottom. Remove the comment markers and example text when ready.
-3. For a GitHub profile, use a public repository named exactly like the account username. For an existing project, merge the relevant sections with its README. Back up existing files first.
-4. Upload README.md, assets/ (both images), analysis.sql, monthly.csv, check.py and render.py at the repository root. Keep this setup note locally.
-5. The GIF is already rendered. To regenerate it, use Python 3.10+, install Pillow with python -m pip install Pillow and ensure DejaVuSans.ttf and DejaVuSans-Bold.ttf are installed or copied beside render.py. Run python render.py from the repository root. To check the SQL run python check.py.
-6. The chart is designed for 12 months of 2025 and a $0 to $100,000 range. If replacing the sample, update the chart scale, text, alt description and checks.
